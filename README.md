@@ -20,7 +20,6 @@ Le niveau initial de DS10 : modèle fonctionnel du lieu, cartographie des espace
 ### Phasage
 
 - **Phase 1 — Jackson Cardoso Leite + IA (ce démonstrateur).** Représentation du lieu, comptages agrégés, occupation par salle, scénarios documentés, visualisation des flux : la couche de conception et de lecture, adossée au travail de Jackson sur l'espace, la scénographie et la sculpture.
-- **Phase 2 — Brendon Lucas Pereira da Silva, data scientist senior, dans le cadre d'un service contracté à rémunération garantie.** Ses compétences portent la fidélité quantitative : **vision par ordinateur** et comptage automatisé à partir de caméras (son terrain au Centro de Operações Rio : détection et comptage par YOLO, suivi opérationnel en temps réel), estimation des paramètres de flux, modèles temporels, calibration du modèle sur les observations, **industrialisation** des pipelines de comptage — chaque traitement d'images précédé de l'analyse des finalités, de la nécessité et des bases légales, et conçu pour ne conserver que des agrégats. Son intervention démarre à la signature du contrat de service.
 
 ### Architecture
 
